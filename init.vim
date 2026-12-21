@@ -10,8 +10,8 @@ set clipboard+=unnamedplus
 " Display line numbers
 set number
 
-" Set default color to catppuccin
-color catppuccin
+" Set default color 
+color retrobox
 
 " Import lsp setting and lsp config
 lua require("lsp")
