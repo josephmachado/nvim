@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "org.nvim": {
+      "rev": "6cd80221ec6487dc3656a939ed89abb5e2fe34d0",
+      "src": "https://github.com/xheisenbugx/org.nvim"
+    }
+  }
+}

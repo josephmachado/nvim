@@ -1,0 +1,6 @@
+import os
+
+def add(a: int, b: int) -> int:
+    return a + b
+
+add("hello", 2)
