@@ -1,0 +1,9 @@
+# Defensive ignores: keep secrets and editor clutter out of the repo
+.env
+.env.*
+*.pem
+*.key
+*.swp
+*.swo
+*~
+.DS_Store
