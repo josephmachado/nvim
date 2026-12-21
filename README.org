@@ -1,0 +1,8 @@
+#+NAME: Readme
+#+AUTHOR: Joseph Machado 
+#+DATE: 2026-12-21
+
+** Setting up VM 
+
+1. Install Lima [[https://lima-vm.io/docs/installation/][Docs]]
+2. Start Lima for [[https://lima-vm.io/docs/examples/ai/][AI agents]]
